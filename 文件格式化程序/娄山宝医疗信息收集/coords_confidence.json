@@ -1,0 +1,2235 @@
+[
+  {
+    "name": "桐梓县新站镇山坡村中心卫生室",
+    "address": "新站镇山坡村街道组",
+    "latitude": 28.35556,
+    "longitude": 106.85478,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县新站镇关仓村关仓卫生室",
+    "address": "新站镇关仓村大牛角组",
+    "latitude": 28.38715,
+    "longitude": 106.86136,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县新站镇旧城村岔溪口卫生室",
+    "address": "新站镇旧城村旧城组",
+    "latitude": 28.385,
+    "longitude": 106.85207,
+    "confidence": 65
+  },
+  {
+    "name": "桐梓县新站镇农里村兴隆卫生室",
+    "address": "新站镇农里村新桥组",
+    "latitude": 28.38417,
+    "longitude": 106.86807,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县新站镇中心街道社区卫生室",
+    "address": "新站镇移民安置点",
+    "latitude": 28.38513,
+    "longitude": 106.8607,
+    "confidence": 65
+  },
+  {
+    "name": "桐梓县新站镇蒙渡村蒙渡卫生室",
+    "address": "新站镇蒙渡村小街组",
+    "latitude": 28.421,
+    "longitude": 106.84039,
+    "confidence": 65
+  },
+  {
+    "name": "桐梓县新站镇农里村松林卫生室",
+    "address": "新站镇农里村建兴组",
+    "latitude": 28.38417,
+    "longitude": 106.86807,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县新站镇四兴村奇明卫生室",
+    "address": "新站镇四兴村骑龙组",
+    "latitude": 28.36353,
+    "longitude": 106.92891,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县新站镇捷阵村街道卫生室",
+    "address": "新站镇捷阵村街道",
+    "latitude": 28.47086,
+    "longitude": 106.81762,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县新站镇高石村卫生室\n",
+    "address": "新站镇高石村小沟",
+    "latitude": 28.3978107602,
+    "longitude": 106.85227,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县新站镇蒙渡村山林卫生室",
+    "address": "新站镇蒙渡村柏杨组\n柏杨组",
+    "latitude": 28.42092,
+    "longitude": 106.84033,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县新站镇九龙村层岩卫生室",
+    "address": "新站镇九龙村层岩组",
+    "latitude": 28.4321,
+    "longitude": 106.82924,
+    "confidence": 65
+  },
+  {
+    "name": "桐梓县新站镇四兴村铜锣卫生室",
+    "address": "新站镇四兴村铜锣组",
+    "latitude": 28.3653,
+    "longitude": 106.92891,
+    "confidence": 65
+  },
+  {
+    "name": "桐梓县新站镇旧城村卫生室",
+    "address": "新站镇旧城村旧城组",
+    "latitude": 28.385,
+    "longitude": 106.85207,
+    "confidence": 65
+  },
+  {
+    "name": "桐梓县新站镇蒙渡村田元卫生室",
+    "address": "新站镇蒙渡村大麦组",
+    "latitude": 28.42092,
+    "longitude": 106.84033,
+    "confidence": 75
+  },
+  {
+    "name": "水坝塘镇二坪社区卫生室",
+    "address": "水坝塘镇二坪村街上",
+    "latitude": 28.728076,
+    "longitude": 107.047543,
+    "confidence": 90
+  },
+  {
+    "name": "水坝塘镇复兴社区卫生室",
+    "address": "水坝塘镇复兴社区",
+    "latitude": 28.73637,
+    "longitude": 107.080101,
+    "confidence": 90
+  },
+  {
+    "name": "水坝塘镇马井村卫生室",
+    "address": "水坝塘镇马井村二岩组组",
+    "latitude": 28.71356,
+    "longitude": 107.077453,
+    "confidence": 90
+  },
+  {
+    "name": "水坝塘镇集中村卫生室",
+    "address": "水坝塘镇集中村群星组",
+    "latitude": 28.746961,
+    "longitude": 107.119084,
+    "confidence": 90
+  },
+  {
+    "name": "水坝塘镇坪头村卫生室",
+    "address": "水坝塘镇坪头村前进组",
+    "latitude": 28.746509,
+    "longitude": 107.066702,
+    "confidence": 90
+  },
+  {
+    "name": "水坝塘镇三会村卫生室",
+    "address": "水坝塘镇三会村垭口组",
+    "latitude": 28.733467,
+    "longitude": 107.078733,
+    "confidence": 90
+  },
+  {
+    "name": "水坝塘镇中山村卫生室",
+    "address": "水坝塘镇中山村大坪组",
+    "latitude": 28.717585,
+    "longitude": 107.102199,
+    "confidence": 90
+  },
+  {
+    "name": "水坝塘镇金竹村卫生室",
+    "address": "水坝塘镇金竹村龙井组",
+    "latitude": 28.768432,
+    "longitude": 107.053462,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇卫生院",
+    "address": "桐梓县燎原镇花园移民新村",
+    "latitude": 28.10963,
+    "longitude": 106.799506,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇大关村当坝卫生室",
+    "address": "桐梓县燎原镇大关村当坝组",
+    "latitude": 28.103522,
+    "longitude": 106.796048,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇大关村新河卫生室",
+    "address": "桐梓县燎原镇大关村政府门口",
+    "latitude": 28.102488,
+    "longitude": 106.796364,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇大关村河厂卫生室",
+    "address": "桐梓县燎原镇大关村河厂组",
+    "latitude": 28.101816,
+    "longitude": 106.794518,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇大关村唐家湾卫生室",
+    "address": "桐梓县燎原镇大关村安置地",
+    "latitude": 28.100956,
+    "longitude": 106.796743,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇花园村严家湾卫生室",
+    "address": "桐梓县燎原镇花园村龙城香郡",
+    "latitude": 28.101765,
+    "longitude": 106.797421,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇花园村苏家湾卫生室",
+    "address": "桐梓县燎原镇花园村城投大夏",
+    "latitude": 28.104475,
+    "longitude": 106.799034,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇油草村大坪卫生室",
+    "address": "桐梓县燎原镇油草村大坪组",
+    "latitude": 28.098341,
+    "longitude": 106.787225,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇油草村大沟卫生室",
+    "address": "桐梓县燎原镇油草村大沟组",
+    "latitude": 28.101257,
+    "longitude": 106.783726,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇油草村赵家湾卫生室",
+    "address": "桐梓县燎原镇油草村赵家湾组",
+    "latitude": 28.103461,
+    "longitude": 106.782244,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇油草村石门卫生室",
+    "address": "桐梓县燎原镇油草村石门组",
+    "latitude": 28.100832,
+    "longitude": 106.780514,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇黎思村卫生室",
+    "address": "桐梓县燎原镇黎思村上坝组",
+    "latitude": 28.131693,
+    "longitude": 106.769439,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇罗桥村卫生室",
+    "address": "桐梓县燎原镇罗桥村堰群组",
+    "latitude": 28.088945,
+    "longitude": 106.748512,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇罗桥村大坪卫生室",
+    "address": "桐梓县燎原镇罗桥村大坪组",
+    "latitude": 28.086757,
+    "longitude": 106.750883,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇罗桥村桥头卫生室",
+    "address": "桐梓县燎原镇罗桥村桥头组",
+    "latitude": 28.092386,
+    "longitude": 106.744423,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇山层村卫生室",
+    "address": "桐梓县燎原镇山层村光明组",
+    "latitude": 28.117463,
+    "longitude": 106.747248,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇田坝村卫生室",
+    "address": "桐梓县燎原镇田坝村坪上组",
+    "latitude": 28.065363,
+    "longitude": 106.80009,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇新河社区卫生室",
+    "address": "桐梓县燎原镇新河社区",
+    "latitude": 28.102488,
+    "longitude": 106.796364,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县燎原镇蟠龙社区卫生室",
+    "address": "桐梓县燎原镇蟠龙社区",
+    "latitude": 28.103944,
+    "longitude": 106.79223,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县大河镇龙坪村卫生室",
+    "address": "大河镇龙坪村街上",
+    "latitude": 28.30675,
+    "longitude": 106.83908,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县大河镇石牛村卫生室",
+    "address": "大河镇石牛村街上组",
+    "latitude": 28.292,
+    "longitude": 106.85272,
+    "confidence": 65
+  },
+  {
+    "name": "桐梓县大河镇天桥村卫生室",
+    "address": "大河镇天桥村文星组",
+    "latitude": 28.33422,
+    "longitude": 106.87783,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县大河镇上台村卫生室",
+    "address": "大河镇上台村新建组",
+    "latitude": 28.33867,
+    "longitude": 106.80835,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县大河镇向阳村卫生室",
+    "address": "大河镇向阳村大坡组",
+    "latitude": 28.32558,
+    "longitude": 106.82958,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县大河镇罗溪村卫生室",
+    "address": "大河镇罗溪村营盘组",
+    "latitude": 28.30881,
+    "longitude": 106.81216,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县大河镇七二村卫生室",
+    "address": "大河镇七二村桃园组",
+    "latitude": 28.28297,
+    "longitude": 106.83066,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县新站镇四兴村铜锣卫生室\n",
+    "address": "新站镇四兴村铜锣组",
+    "latitude": 28.364721,
+    "longitude": 106.933359,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县木瓜镇水坝社区卫生室",
+    "address": "桐梓县木瓜镇水坝社区堰塘组",
+    "latitude": 28.609783,
+    "longitude": 106.919135,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县木瓜镇水银村街上卫生室",
+    "address": "桐梓县木瓜镇水银村街上",
+    "latitude": 28.636861,
+    "longitude": 106.97701,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县木瓜镇水银村卫生室",
+    "address": "桐梓县木瓜镇水银村梅垭组",
+    "latitude": 28.643734,
+    "longitude": 106.989672,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县木瓜镇英台村卫生室",
+    "address": "桐梓县木瓜镇英台村堡上组",
+    "latitude": 28.680447,
+    "longitude": 106.927234,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县木瓜镇塘口村卫生室",
+    "address": "桐梓县木瓜镇塘口村塘口组",
+    "latitude": 28.644644,
+    "longitude": 106.888746,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县木瓜镇中山村卫生室",
+    "address": "桐梓县木瓜镇中山村中山组",
+    "latitude": 28.578025,
+    "longitude": 106.953258919637,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县木瓜镇浸水村卫生室",
+    "address": "桐梓县木瓜镇浸水村村委旁",
+    "latitude": 28.617232,
+    "longitude": 106.957303,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县木瓜镇幸家村卫生室",
+    "address": "桐梓县木瓜镇幸家村砖房组",
+    "latitude": 28.626776,
+    "longitude": 106.973159,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县木瓜镇柿花村卫生室",
+    "address": "桐梓县木瓜镇柿花村村委旁",
+    "latitude": null,
+    "longitude": 107.018516,
+    "confidence": 20
+  },
+  {
+    "name": "桐梓县木瓜镇新坝村卫生室",
+    "address": "桐梓县木瓜镇新坝村南垭组",
+    "latitude": 28.6291,
+    "longitude": 106.926326,
+    "confidence": 80
+  },
+  {
+    "name": "桐梓县木瓜镇西山村卫生室",
+    "address": "桐梓县木瓜镇西山村茶园组",
+    "latitude": 28.608129,
+    "longitude": 106.90712,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县木瓜镇四垭村卫生室",
+    "address": "桐梓县木瓜镇四垭村四垭组",
+    "latitude": 28.59909,
+    "longitude": 106.889283,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县木瓜镇铁山社区卫生室",
+    "address": "桐梓县木瓜镇铁山社区村委旁",
+    "latitude": 28.633232,
+    "longitude": 106.90534,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县木瓜镇木瓜社区卫生室",
+    "address": "桐梓县木瓜镇木瓜社区街上",
+    "latitude": 28.642649,
+    "longitude": 106.913398,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县容光镇联龙村卫生室",
+    "address": "桐梓县容光镇联龙村盘龙",
+    "latitude": 28.165654,
+    "longitude": 106.481488,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县容光镇双垭村卫生室",
+    "address": "桐梓县容光镇双垭村村委会旁",
+    "latitude": 28.13788,
+    "longitude": 106.468531,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县容光镇螺丝村卫生室",
+    "address": "桐梓县容光镇螺丝村村委会旁",
+    "latitude": 28.15016,
+    "longitude": 106.487184,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县容光镇云丰村云庆卫生室",
+    "address": "桐梓县容光镇老街街上",
+    "latitude": 28.163501,
+    "longitude": 106.507421,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县容光镇云丰社区卫生室",
+    "address": "桐梓县容光镇云丰社区红关",
+    "latitude": 28.138302,
+    "longitude": 106.513675,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县容光镇云龙社区卫生室",
+    "address": "桐梓县容光镇云龙社区六组",
+    "latitude": 28.1715,
+    "longitude": 106.5181,
+    "confidence": 80
+  },
+  {
+    "name": "桐梓县容光镇云龙社区枣树垭卫生室",
+    "address": "桐梓县容光镇集镇新街上",
+    "latitude": 28.170684,
+    "longitude": 106.51044,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县容光镇元木村卫生室",
+    "address": "桐梓县容光镇元木村千口",
+    "latitude": 28.1644,
+    "longitude": 106.5394,
+    "confidence": 80
+  },
+  {
+    "name": "桐梓县容光镇大箐村卫生室",
+    "address": "桐梓县容光镇大箐村大箐湾",
+    "latitude": 28.144197,
+    "longitude": 106.552467,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇克勤村卫生室",
+    "address": "桐梓县花秋镇克勤村南垭",
+    "latitude": 28.123194,
+    "longitude": 106.620605,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇克勤村大坝卫生室",
+    "address": "桐梓县花秋镇克勤村枣树湾",
+    "latitude": 28.108611,
+    "longitude": 106.620556,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇克勤村金山卫生室",
+    "address": "桐梓县花秋镇金山村核桃坝",
+    "latitude": 28.117679,
+    "longitude": 106.639309,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇兴河村卫生室",
+    "address": "桐梓县花秋镇兴河村三环土",
+    "latitude": 28.147504,
+    "longitude": 106.628489,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇石步村卫生室",
+    "address": "桐梓县花秋镇石步村街上",
+    "latitude": 28.148024,
+    "longitude": 106.632614,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇石步村群星卫生室",
+    "address": "桐梓县花秋镇群星村寿长坝",
+    "latitude": 28.147926,
+    "longitude": 106.632623,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇李坪村卫生室",
+    "address": "桐梓县花秋镇李坪村刀门",
+    "latitude": 28.128639,
+    "longitude": 106.616213,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇乐境村卫生室",
+    "address": "桐梓县花秋镇乐境村乐境公社",
+    "latitude": 28.145427,
+    "longitude": 106.593806,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇乐境村东山坪卫生室",
+    "address": "桐梓县花秋镇东山坪村田坝",
+    "latitude": 28.167771,
+    "longitude": 106.594813,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇龙井沟村卫生室",
+    "address": "桐梓县花秋镇龙井沟村槐树湾",
+    "latitude": 28.106961,
+    "longitude": 106.609675,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇木堰村卫生室",
+    "address": "桐梓县花秋镇木堰村三木台",
+    "latitude": 28.087233,
+    "longitude": 106.60666,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇花秋社区卫生室",
+    "address": "桐梓县花秋镇花秋社区街上",
+    "latitude": 28.112263,
+    "longitude": 106.595321,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇花秋社区银盆卫生室",
+    "address": "桐梓县花秋镇花秋社区银盆村山羊杠",
+    "latitude": 28.112238,
+    "longitude": 106.594318,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇大岩村卫生室",
+    "address": "桐梓县花秋镇大岩村岩角",
+    "latitude": 28.056232,
+    "longitude": 106.593937,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇岔水村卫生室",
+    "address": "桐梓县花秋镇冯大垭村街上",
+    "latitude": 28.027687,
+    "longitude": 106.552472,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇岔水村龙塘卫生室",
+    "address": "桐梓县花秋镇龙塘村林树坪",
+    "latitude": 28.0475,
+    "longitude": 106.557222,
+    "confidence": 80
+  },
+  {
+    "name": "桐梓县花秋镇岔水村河扁卫生室",
+    "address": "桐梓县花秋镇岔水村岔水老街",
+    "latitude": 28.027687,
+    "longitude": 106.552472,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇天生桥社区卫生室",
+    "address": "桐梓县花秋镇天生桥社区桐花",
+    "latitude": 28.100193,
+    "longitude": 106.577766,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇天生桥社区沙坝卫生室",
+    "address": "桐梓县花秋镇天生桥社区沙坝",
+    "latitude": 28.1033,
+    "longitude": 106.576648,
+    "confidence": 80
+  },
+  {
+    "name": "桐梓县花秋镇青山村卫生室",
+    "address": "桐梓县花秋镇青山村石笋湾",
+    "latitude": 28.088911,
+    "longitude": 106.56946,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇青山村三岔河卫生室",
+    "address": "桐梓县花秋镇三岔河村黄家店子",
+    "latitude": 28.097313,
+    "longitude": 106.578038,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇青山村下坝卫生室",
+    "address": "桐梓县花秋镇下坝村下坝",
+    "latitude": 28.097158,
+    "longitude": 106.577771,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇石关社区卫生室",
+    "address": "桐梓县花秋镇石关社区毛盖山组33号",
+    "latitude": 28.07113,
+    "longitude": 106.556896,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇石关社区河坝卫生室",
+    "address": "桐梓县花秋镇石关社区河坝村青杠林",
+    "latitude": 28.071132,
+    "longitude": 106.556903,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县花秋镇新田村卫生室",
+    "address": "桐梓县花秋镇新田村三合",
+    "latitude": 28.078843,
+    "longitude": 106.543714,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县楚米镇元田社区下湾卫生室",
+    "address": "元田社区下湾组",
+    "latitude": 28.189789,
+    "longitude": 106.841217,
+    "confidence": 80
+  },
+  {
+    "name": "桐梓县楚米镇元田社区中心卫生室",
+    "address": "元田社区新街组",
+    "latitude": 28.1916,
+    "longitude": 106.833581,
+    "confidence": 70
+  },
+  {
+    "name": "桐梓县楚米镇元田社区枣木卫生室",
+    "address": "元田社区新街组",
+    "latitude": 28.192457,
+    "longitude": 106.83187,
+    "confidence": 80
+  },
+  {
+    "name": "桐梓县楚米镇枕泉翠谷卫生室",
+    "address": "楚米镇元田社区碗厂组",
+    "latitude": 28.175088,
+    "longitude": 106.798937,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县楚米镇三座社区中心卫生室",
+    "address": "桐梓县楚米镇三座社区滩口组",
+    "latitude": 28.205715,
+    "longitude": 106.844819,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县楚米镇三座社区马路卫生室",
+    "address": "桐梓县楚米镇三座社区马路组马路组",
+    "latitude": 28.217925,
+    "longitude": 106.851373,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县楚米镇三台村店子卫生室",
+    "address": "三台村竹林组",
+    "latitude": 28.234249,
+    "longitude": 106.887101,
+    "confidence": 80
+  },
+  {
+    "name": "桐梓县楚米镇楚蔬社区中心卫生室",
+    "address": "桐梓县楚米镇楚蔬社区安置地",
+    "latitude": 28.226726,
+    "longitude": 106.837462,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县楚米镇楚蔬社区龙泉卫生室",
+    "address": "楚米镇楚蔬社区龙泉组",
+    "latitude": 28.226576,
+    "longitude": 106.837211,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县楚米镇八一村中心卫生室",
+    "address": "楚米镇八一村回龙组",
+    "latitude": 28.24064,
+    "longitude": 106.821879,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县楚米镇高山村中心卫生室",
+    "address": "楚米镇高山村河坝组",
+    "latitude": 28.251799,
+    "longitude": 106.776899,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县楚米镇马元岩社区卫生室",
+    "address": "桐梓县楚米镇马元岩社区10一1一8",
+    "latitude": 28.183497,
+    "longitude": 106.841675,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道小坝社区新街卫生室",
+    "address": "桐梓县海校街道小坝社区新街",
+    "latitude": 28.147891,
+    "longitude": 106.829171,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道小坝社区下元卫生室",
+    "address": "桐梓县海校街道小坝社区下元",
+    "latitude": 28.170911,
+    "longitude": 106.815106,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道小坝社区石磙卫生室",
+    "address": "桐梓县海校街道小坝社区石磙",
+    "latitude": 28.170911,
+    "longitude": 106.815106,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道小坝社区红庄卫生室",
+    "address": "桐梓县海校街道小坝社区红庄",
+    "latitude": 28.143603,
+    "longitude": 106.825475,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道小坝社区瓦厂卫生室",
+    "address": "桐梓县海校街道小坝社区红庄路19号门面",
+    "latitude": 28.143286,
+    "longitude": 106.82633,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道小坝社区玉柳卫生室",
+    "address": "桐梓县海校街道小坝社区玉柳",
+    "latitude": 28.142983,
+    "longitude": 106.826973,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道小坝社区周家湾卫生室",
+    "address": "桐梓县海校街道小坝社区周家湾",
+    "latitude": 28.139536,
+    "longitude": 106.82365,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道水井社区水井坎卫生室",
+    "address": "桐梓县海校街道水井社区武胜路西南1区C栋4-5号门面",
+    "latitude": 28.151564,
+    "longitude": 106.796504,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道水井社区杨柳坪卫生室",
+    "address": "桐梓县海校街道水井社区杨柳坪",
+    "latitude": 28.150833,
+    "longitude": 106.791667,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道水井社区周家湾卫生室",
+    "address": "桐梓县海校街道水井社区周家湾茶厂对面",
+    "latitude": 28.137742,
+    "longitude": 106.817839,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道水井社区三合头卫生室",
+    "address": "桐梓县海校街道水井社区三合头",
+    "latitude": 28.137651,
+    "longitude": 106.817824,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道东山社区新房卫生室",
+    "address": "桐梓县海校街道东山社区新房",
+    "latitude": 28.169566,
+    "longitude": 106.849395,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道东山社区麻柳湾卫生室",
+    "address": "桐梓县海校街道东山社区麻柳湾",
+    "latitude": 28.141513,
+    "longitude": 106.831362,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道东山社区东山卫生室",
+    "address": "桐梓县海校街道东山社区东山",
+    "latitude": 28.162125,
+    "longitude": 106.846136,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县海校街道白果树卫生室",
+    "address": "桐梓县海校街道柏果树社区",
+    "latitude": 28.164386,
+    "longitude": 106.83429,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县夜郎镇夜郎村元村湾卫生室",
+    "address": "桐梓县夜郎镇元村组夜郎街口",
+    "latitude": 28.399217,
+    "longitude": 106.789042,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县夜郎镇庙坝村榜上卫生室",
+    "address": "桐梓县夜郎镇庙坝村委旁",
+    "latitude": 28.400113,
+    "longitude": 106.795665,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县夜郎镇观岩村湖村沟卫生室",
+    "address": "桐梓县夜郎镇观岩村湖村沟组",
+    "latitude": 28.379192,
+    "longitude": 106.788142,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县夜郎镇方岩村青坪卫生室",
+    "address": "桐梓县夜郎镇方岩村委附近",
+    "latitude": 28.423751,
+    "longitude": 106.798794,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县夜郎镇华峰村大坪卫生室",
+    "address": "桐梓县夜郎镇华峰村委旁",
+    "latitude": 28.435869,
+    "longitude": 106.754434,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县夜郎镇茶台村羊坝卫生室",
+    "address": "桐梓县夜郎镇茶台村委旁",
+    "latitude": 28.375983,
+    "longitude": 106.752691,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县夜郎镇中山村中山卫生室",
+    "address": "桐梓县夜郎镇中山村溶洞酒店附近",
+    "latitude": 28.31776,
+    "longitude": 106.754009,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县夜郎镇凉水村石板溪卫生室",
+    "address": "桐梓县夜郎镇凉水村石板溪组",
+    "latitude": 28.381569,
+    "longitude": 106.815543,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县黄莲乡芭蕉溪村卫生室",
+    "address": "桐梓县黄莲乡芭蕉溪村芭蕉组",
+    "latitude": 28.55488,
+    "longitude": 107.064107,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县黄莲乡上螺蟹村卫生室",
+    "address": "桐梓县黄莲乡上螺蟹村关上组",
+    "latitude": 28.55145181,
+    "longitude": 107.08098664,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县黄莲乡向坪村卫生室",
+    "address": "桐梓县黄莲乡向坪村南垭组",
+    "latitude": 28.53175052,
+    "longitude": 106.96592968,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县黄莲乡新庄村卫生室",
+    "address": "桐梓县黄莲乡新庄村杉树组",
+    "latitude": 28.55697939,
+    "longitude": 106.99240039,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县松坎镇三元社区卫生室",
+    "address": "桐梓县松坎镇三元社区三元组",
+    "latitude": 28.53761002,
+    "longitude": 106.86101001,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县松坎镇三元社区干河卫生室",
+    "address": "桐梓县松坎镇三元社区干河组",
+    "latitude": 28.48865722,
+    "longitude": 106.83080767,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县松坎镇茶店村卫生室",
+    "address": "桐梓县松坎镇茶店村",
+    "latitude": 28.57191867,
+    "longitude": 106.88905275,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县松坎镇茅坝社区卫生室",
+    "address": "桐梓县松坎镇茅坝社区",
+    "latitude": 28.53761002,
+    "longitude": 106.86101001,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县松坎镇茅坝社区院子卫生室",
+    "address": "桐梓县松坎镇茅坝社区院子组",
+    "latitude": 28.53761002,
+    "longitude": 106.86101001,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县松坎镇岩椅村卫生室",
+    "address": "桐梓县松坎镇岩椅村",
+    "latitude": 28.51218079,
+    "longitude": 106.89856961,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县松坎镇岩椅村长五间卫生室",
+    "address": "桐梓县松坎镇岩椅村长五间组",
+    "latitude": 28.512226,
+    "longitude": 106.898576,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县松坎镇柏山村卫生室",
+    "address": "桐梓县松坎镇柏山村",
+    "latitude": 28.53761002,
+    "longitude": 106.86101001,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县松坎镇水柴村卫生室",
+    "address": "桐梓县松坎镇水柴村",
+    "latitude": 28.55104035,
+    "longitude": 106.91351936,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县狮溪镇烫山村小堡卫生室",
+    "address": "桐梓县狮溪镇烫山村小堡组",
+    "latitude": 28.781278,
+    "longitude": 107.117314,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县狮溪镇烫山村卫生室",
+    "address": "桐梓县狮溪镇烫山村高家嘴组",
+    "latitude": 28.775228,
+    "longitude": 107.117297,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县狮溪镇大兴社区卫生室",
+    "address": "桐梓县狮溪镇大兴社区先锋组",
+    "latitude": 28.799119,
+    "longitude": 107.102533,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县狮溪镇黄坪村卫生室",
+    "address": "桐梓县狮溪镇黄坪村黄坪组",
+    "latitude": 28.815536,
+    "longitude": 107.104639,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县狮溪镇黄坪村群益卫生室",
+    "address": "桐梓县狮溪镇黄坪村群益组",
+    "latitude": 28.815536,
+    "longitude": 107.104639,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县狮溪镇箐坝村卫生室",
+    "address": "桐梓县狮溪镇箐坝村当坝",
+    "latitude": 28.822986,
+    "longitude": 107.067597,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县狮溪镇狮溪社区新街卫生室",
+    "address": "桐梓县狮溪镇狮溪社区街上",
+    "latitude": 28.835183,
+    "longitude": 107.122478,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县狮溪镇狮溪社区关石坎卫生室",
+    "address": "桐梓县狮溪镇狮溪社区关石坎",
+    "latitude": 28.835681,
+    "longitude": 107.123861,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县狮溪镇殷家坝社区卫生室",
+    "address": "桐梓县狮溪镇殷家坝社区和平组",
+    "latitude": 28.8421,
+    "longitude": 107.110361,
+    "confidence": 80
+  },
+  {
+    "name": "桐梓县狮溪镇界牌村卫生室",
+    "address": "桐梓县狮溪镇界牌村界牌组",
+    "latitude": 28.87575,
+    "longitude": 107.103644,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县狮溪镇瓮生村卫生室",
+    "address": "桐梓县狮溪镇瓮生村瓮生组",
+    "latitude": 28.851275,
+    "longitude": 107.137586,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县狮溪镇白台村卫生室",
+    "address": "桐梓县狮溪镇白台村长远组",
+    "latitude": 28.823753,
+    "longitude": 107.151097,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县狮溪镇瓦房村卫生室",
+    "address": "桐梓县狮溪镇瓦房村瓦房",
+    "latitude": 28.801694,
+    "longitude": 107.171975,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县茅石镇新桥村浑水卫生室",
+    "address": "桐梓县茅石镇新桥村浑水组",
+    "latitude": 28.1662617,
+    "longitude": 106.91889893,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县茅石镇高垭村卫生室",
+    "address": "桐梓县茅石镇高垭村罗石井组",
+    "latitude": 28.07505968,
+    "longitude": 106.94746968,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县茅石镇茅坝社区茅龙卫生室",
+    "address": "桐梓县茅石镇茅坝社区茅龙组",
+    "latitude": 28.10358028,
+    "longitude": 106.91547005,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县茅石镇茅坝社区茅坝卫生室",
+    "address": "桐梓县茅石镇茅坝社区街上组",
+    "latitude": 28.10287022,
+    "longitude": 106.91546993,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县茅石镇龙会村张家沟卫生室",
+    "address": "桐梓县茅石镇龙会村张家沟组",
+    "latitude": 28.1587956,
+    "longitude": 106.89483989,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县茅石镇龙会村大坡卫生室",
+    "address": "桐梓县茅石镇龙会村大坡组",
+    "latitude": 28.15865071,
+    "longitude": 106.89639985,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县茅石镇新桥村新桥卫生室",
+    "address": "桐梓县茅石镇新桥村街上组",
+    "latitude": 28.1662617,
+    "longitude": 106.91889893,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县茅石镇镇龙村冯家坝卫生室",
+    "address": "桐梓县茅石镇镇龙村冯家坝组",
+    "latitude": 28.07065582,
+    "longitude": 106.92167574,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县茅石镇镇龙村中心组卫生室",
+    "address": "桐梓县茅石镇镇龙村中心组",
+    "latitude": 28.06623937,
+    "longitude": 106.92721946,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县茅石镇山茶村卫生室",
+    "address": "桐梓县茅石镇山茶村寨子组",
+    "latitude": 28.11524092,
+    "longitude": 106.96317946,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县茅石镇中关村卫生室",
+    "address": "桐梓县茅石镇中关村龙塘组",
+    "latitude": 28.03860921,
+    "longitude": 106.93196059,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县茅石镇团结村河坝卫生室",
+    "address": "桐梓县茅石镇团结村河坝组",
+    "latitude": 28.17158915,
+    "longitude": 106.93142997,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县茅石镇团结村楠木桥卫生室",
+    "address": "桐梓县茅石镇团结村楠木组",
+    "latitude": 28.17223313,
+    "longitude": 106.93174746,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县芭蕉镇河坝村田湾卫生室",
+    "address": "桐梓县芭蕉镇河坝村田湾",
+    "latitude": 28.69535844,
+    "longitude": 107.17383999,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县芭蕉镇黄溪村卫生室",
+    "address": "桐梓县芭蕉镇黄溪村湾的",
+    "latitude": 28.71653007,
+    "longitude": 107.21963002,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县芭蕉镇李家沟村移民安置点卫生室",
+    "address": "桐梓县芭蕉镇李家沟社区移民安置点",
+    "latitude": 28.73511177,
+    "longitude": 107.19575334,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县芭蕉镇李家沟村苍湾卫生室",
+    "address": "桐梓县芭蕉镇李家沟社区苍湾",
+    "latitude": 28.730158,
+    "longitude": 107.179598,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县芭蕉镇长岩村卫生室",
+    "address": "桐梓县芭蕉镇长岩村宝龙山",
+    "latitude": 28.73613055,
+    "longitude": 107.1964597,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县芭蕉镇光荣村香湾卫生室",
+    "address": "桐梓县芭蕉镇光荣村香湾",
+    "latitude": 28.7535996,
+    "longitude": 107.22519984,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县芭蕉镇李家沟村上街卫生室",
+    "address": "桐梓县芭蕉镇李家沟社区上街",
+    "latitude": 28.730158,
+    "longitude": 107.179598,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县风水镇建新社区卫生室",
+    "address": "风水镇建新村一组",
+    "latitude": 28.080556,
+    "longitude": 106.526667,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县风水镇荣保社区荣保卫生室",
+    "address": "风水镇荣保村二组",
+    "latitude": 28.082778,
+    "longitude": 106.516944,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县风水镇荣保社区卫生室",
+    "address": "风水镇荣保村二组",
+    "latitude": 28.07947,
+    "longitude": 106.520537,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县风水镇江岩社区卫生室",
+    "address": "风水镇江岩村六组",
+    "latitude": 28.07502,
+    "longitude": 106.523705,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县风水镇火石村卫生室",
+    "address": "风水镇火石村三组",
+    "latitude": 28.073284,
+    "longitude": 106.495125,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县风水镇泡通村卫生室",
+    "address": "风水镇泡通村五组",
+    "latitude": 28.08699963,
+    "longitude": 106.49120973,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县风水镇木艾村卫生室",
+    "address": "风水镇木艾村四组",
+    "latitude": 28.11263751,
+    "longitude": 106.49528831,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县风水镇核桃村卫生室",
+    "address": "风水镇核桃村三组",
+    "latitude": 28.116629,
+    "longitude": 106.466325,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县风水镇坪子村卫生室",
+    "address": "风水镇坪子村一组",
+    "latitude": 28.050602,
+    "longitude": 106.509724,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县风水镇虎脑村卫生室",
+    "address": "风水镇虎脑村二组",
+    "latitude": 28.111573,
+    "longitude": 106.508756,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇公平村公平卫生室",
+    "address": "官仓镇公平村学校旁",
+    "latitude": 28.01863231,
+    "longitude": 106.73686045,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇公平村卫生室",
+    "address": "官仓镇公平村王林山组",
+    "latitude": 28.01863231,
+    "longitude": 106.73686045,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇三合村卫生室",
+    "address": "官仓镇三合村关水垭组",
+    "latitude": 28.01863231,
+    "longitude": 106.73686045,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇红旗社区卫生室",
+    "address": "官仓镇红旗社区高家咀组",
+    "latitude": 28.03843314,
+    "longitude": 106.7552493,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇楠木村响水场口卫生室",
+    "address": "官仓镇楠木村响水场口",
+    "latitude": 28.01863231,
+    "longitude": 106.73686045,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇楠木村卫生室",
+    "address": "官仓镇楠木村街上",
+    "latitude": 28.032303,
+    "longitude": 106.766244,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇朱天村卫生室",
+    "address": "官仓镇朱天村河坝组",
+    "latitude": 28.02584358,
+    "longitude": 106.77432931,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇太平社区卫生室",
+    "address": "官仓镇太平社区团山组",
+    "latitude": 28.01863231,
+    "longitude": 106.73686045,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇人民村卫生室",
+    "address": "官仓镇人民村人朝坝",
+    "latitude": 28.013213,
+    "longitude": 106.703823,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇堡上村卫生室",
+    "address": "官仓镇堡上村九台组",
+    "latitude": 27.981598,
+    "longitude": 106.70009,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇小河村卫生室",
+    "address": "官仓镇小河村连二塘组",
+    "latitude": 27.96626,
+    "longitude": 106.705451,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇曙光村卫生室",
+    "address": "官仓镇曙光村丰收组",
+    "latitude": 27.998696,
+    "longitude": 106.697699,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇官仓社区卫生室",
+    "address": "官仓镇官仓社区仓上组",
+    "latitude": 28.028508,
+    "longitude": 106.721774,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇石皇村卫生室",
+    "address": "官仓镇石皇村建兴组",
+    "latitude": 28.059985,
+    "longitude": 106.737773,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇羊复村卫生室",
+    "address": "官仓镇羊复村五根树组",
+    "latitude": 28.023408,
+    "longitude": 106.69094,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县官仓镇马孔村卫生室",
+    "address": "官仓镇马孔村小坝组",
+    "latitude": 28.05218,
+    "longitude": 106.68114,
+    "confidence": 75
+  },
+  {
+    "name": "桐梓县小水乡田上村全兴卫生室",
+    "address": "小水乡田上村田上组",
+    "latitude": 28.40661219,
+    "longitude": 106.90108157,
+    "confidence": 90
+  },
+  {
+    "name": "小水乡三坝村卫生室",
+    "address": "小水乡三坝村三坝组",
+    "latitude": 28.437763,
+    "longitude": 106.949353,
+    "confidence": 90
+  },
+  {
+    "name": "小水乡田上村卫生室",
+    "address": "小水乡田上村田上组",
+    "latitude": 28.4088,
+    "longitude": 106.9013,
+    "confidence": 80
+  },
+  {
+    "name": "小水乡同盟村卫生室",
+    "address": "小水乡同盟村",
+    "latitude": 28.475967,
+    "longitude": 106.893641,
+    "confidence": 90
+  },
+  {
+    "name": "小水乡石场村卫生室",
+    "address": "小水乡石场村石坝组",
+    "latitude": 28.412686,
+    "longitude": 106.90052,
+    "confidence": 90
+  },
+  {
+    "name": "小水乡马岩村卫生室",
+    "address": "小水乡马岩村",
+    "latitude": 28.40854,
+    "longitude": 106.947555,
+    "confidence": 90
+  },
+  {
+    "name": "小水乡合理村卫生室",
+    "address": "小水乡合理村合理组",
+    "latitude": 28.477377,
+    "longitude": 106.87421,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇尧龙山社区中心卫生室",
+    "address": "桐梓县尧龙山镇尧龙山社区街上",
+    "latitude": 28.566544,
+    "longitude": 106.798897,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇尧龙山社区梅子垭卫生室",
+    "address": "桐梓县尧龙山镇尧龙山社区梅子垭组",
+    "latitude": 28.561671,
+    "longitude": 106.78682,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇怀国寺村怀国寺卫生室",
+    "address": "桐梓县尧龙山镇怀国寺村村民委员会旁",
+    "latitude": 28.58585,
+    "longitude": 106.772917,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇怀国寺村城基岗卫生室",
+    "address": "桐梓县尧龙山镇怀国寺村城基岗组",
+    "latitude": 28.58575982,
+    "longitude": 106.77296023,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇刘家山村青杠林卫生室",
+    "address": "桐梓县尧龙山镇刘家山村青杠林组",
+    "latitude": 28.619716,
+    "longitude": 106.784668,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇刘家山村天神坪卫生室",
+    "address": "桐梓县尧龙山镇刘家山村村民委员会旁",
+    "latitude": 28.599967,
+    "longitude": 106.788533,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇箭头村团结卫生室",
+    "address": "桐梓县尧龙山镇箭头村村民委员会旁",
+    "latitude": 28.548557,
+    "longitude": 106.762292,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇沿岩村亮节卫生室",
+    "address": "桐梓县尧龙山镇沿岩村村民委员会旁",
+    "latitude": 28.549457,
+    "longitude": 106.821013,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇安宁村垭口上卫生室",
+    "address": "桐梓县尧龙山镇安宁村垭口上组",
+    "latitude": 28.582505,
+    "longitude": 106.837992,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇安宁村狮子湾卫生室",
+    "address": "桐梓县尧龙山镇安宁村狮子湾组",
+    "latitude": 28.583052,
+    "longitude": 106.843142,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇小水村金家卫生室",
+    "address": "桐梓县尧龙山镇小水村村民委员会旁",
+    "latitude": 28.529566,
+    "longitude": 106.741727,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇大面坡村尖山子卫生室",
+    "address": "桐梓县尧龙山镇大面坡村尖山子组",
+    "latitude": 28.595167,
+    "longitude": 106.819891,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇大面坡村大面坡卫生室",
+    "address": "桐梓县尧龙山镇大面坡村书房组",
+    "latitude": 28.593851,
+    "longitude": 106.829261,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇酒店垭社区中心卫生室",
+    "address": "桐梓县尧龙山镇酒店垭社区居委会旁",
+    "latitude": 28.579904,
+    "longitude": 106.836317,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县尧龙山镇水辽村卫生室（水辽分院）",
+    "address": "桐梓县尧龙山镇水辽村村民委员会",
+    "latitude": 28.53214,
+    "longitude": 106.764734,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县坡渡镇坡渡社区卫生室",
+    "address": "桐梓县坡渡镇坡渡社区河坝组",
+    "latitude": 28.74997175,
+    "longitude": 106.83523597,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县坡渡镇木人台社区木人台卫生室",
+    "address": "桐梓县坡渡镇木人台社区垭口",
+    "latitude": 28.765507,
+    "longitude": 106.84987,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县坡渡镇木人台社区田湾卫生室",
+    "address": "桐梓县坡渡镇木人台社区田湾",
+    "latitude": 28.761386,
+    "longitude": 106.859176,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县坡渡镇田垭村回龙卫生室",
+    "address": "桐梓县坡渡镇田垭村回龙",
+    "latitude": 28.760432,
+    "longitude": 106.88989,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县坡渡镇田垭村龙井卫生室",
+    "address": "桐梓县坡渡镇田垭村龙井",
+    "latitude": 28.782138,
+    "longitude": 106.88522,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县坡渡镇林紫村林紫卫生室",
+    "address": "桐梓县坡渡镇林紫村丰岩头",
+    "latitude": 28.760827,
+    "longitude": 106.92453,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县坡渡镇林紫村联丰卫生室",
+    "address": "桐梓县坡渡镇林紫村大坪",
+    "latitude": 28.765705,
+    "longitude": 106.909364,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县坡渡镇高梁村高梁卫生室",
+    "address": "桐梓县坡渡镇高梁村大岗",
+    "latitude": 28.78738,
+    "longitude": 106.935242,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县坡渡镇酒店村酒店卫生室",
+    "address": "桐梓县坡渡镇酒店村街上",
+    "latitude": 28.688245,
+    "longitude": 106.887998,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县坡渡镇高台村高台卫生室",
+    "address": "桐梓县坡渡镇高台村高台",
+    "latitude": 28.726108,
+    "longitude": 106.878922,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道官渡社区官渡大桥卫生室",
+    "address": "桐梓县娄山关街道官渡社区官渡大桥",
+    "latitude": 28.123222,
+    "longitude": 106.822256,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道官渡社区官渡河卫生室",
+    "address": "桐梓县娄山关街道官渡社区官渡河龙湾1-1-4号门面",
+    "latitude": 28.122595,
+    "longitude": 106.823422,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道官渡社区堰塘湾卫生室",
+    "address": "桐梓县娄山关街道官渡社区堰塘湾",
+    "latitude": 28.130179,
+    "longitude": 106.823207,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道官渡社区曙光卫生室",
+    "address": "桐梓县娄山关街道官渡社区曙光组半山小区",
+    "latitude": 28.12729,
+    "longitude": 106.817032,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道官渡社区营盘山卫生室",
+    "address": "桐梓县娄山关街道官渡社区营盘山",
+    "latitude": 28.126778,
+    "longitude": 106.81991,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道官渡社区和平卫生室",
+    "address": "桐梓县娄山关街道官渡社区和平",
+    "latitude": 28.126688,
+    "longitude": 106.808028,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道西湖社区江石地卫生室",
+    "address": "桐梓县娄山关街道西湖社区江石地",
+    "latitude": 28.135066,
+    "longitude": 106.856625,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道鞍山社区彩阳卫生室",
+    "address": "桐梓县娄山关街道鞍山社区逸景嘉苑8栋1-9号",
+    "latitude": 28.114111,
+    "longitude": 106.831525,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道鞍山社区沙嘴卫生室",
+    "address": "桐梓县娄山关街道鞍山社区沙嘴",
+    "latitude": 28.099827,
+    "longitude": 106.833469,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道鞍山社区高桥卫生室",
+    "address": "桐梓县娄山关街道鞍山社区南部新城C区47号门面",
+    "latitude": 28.116217,
+    "longitude": 106.827404,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道鞍山社区南天门卫生室",
+    "address": "桐梓县娄山关街道鞍山社区南天门",
+    "latitude": 28.104234,
+    "longitude": 106.832161,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道鞍山社区凉水井卫生室",
+    "address": "桐梓县娄山关街道鞍山社区凉水井",
+    "latitude": 28.10699138,
+    "longitude": 106.83084989,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道杉坪村卫生室",
+    "address": "桐梓县娄山关街道杉坪村黄家坝",
+    "latitude": 28.077609,
+    "longitude": 106.84416,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道杉坪村景区卫生室",
+    "address": "桐梓县娄山关街道杉坪村打闹坪村民组",
+    "latitude": 28.07176053,
+    "longitude": 106.84054002,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道娄山社区南溪口卫生室",
+    "address": "桐梓县娄山关街道娄山社区南溪口",
+    "latitude": 28.043232,
+    "longitude": 106.851987,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道娄山社区红花园卫生室",
+    "address": "桐梓县娄山关街道娄山社区红花园",
+    "latitude": 28.064954,
+    "longitude": 106.850739,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道峰岩村卫生室",
+    "address": "桐梓县娄山关街道峰岩村沙坝",
+    "latitude": 28.088378,
+    "longitude": 106.87674,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道工农社区沙岗卫生室",
+    "address": "桐梓县娄山关街道工农社区沙岗",
+    "latitude": 28.117354,
+    "longitude": 106.846835,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道工农社区杨家湾卫生室",
+    "address": "桐梓县娄山关街道工农社区杨家湾",
+    "latitude": 28.118994,
+    "longitude": 106.838081,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道工农社区大树卫生室",
+    "address": "桐梓县娄山关街道工农社区大树",
+    "latitude": 28.117698,
+    "longitude": 106.852323,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道工农社区水井卫生室",
+    "address": "桐梓县娄山关街道工农社区水井",
+    "latitude": 28.121372,
+    "longitude": 106.843573,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道城郊社区穿洞卫生室",
+    "address": "桐梓县娄山关街道城郊社区穿洞",
+    "latitude": 28.130005,
+    "longitude": 106.836149,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道城郊社区尚河城卫生室",
+    "address": "桐梓县娄山关街道城郊社区尚河城B栋门面1-54，1-30",
+    "latitude": 28.127165,
+    "longitude": 106.82613,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道城郊社区朱沙河卫生室",
+    "address": "桐梓县娄山关街道城郊社区朱沙河",
+    "latitude": 28.13000555,
+    "longitude": 106.83614872,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道城郊社区文笔北路卫生室",
+    "address": "桐梓县娄山关街道城郊社区四化路交通安置房67号门面",
+    "latitude": 28.130006,
+    "longitude": 106.836149,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道城郊社区西湖路卫生室",
+    "address": "桐梓县娄山关街道城郊社区西湖路",
+    "latitude": 28.130006,
+    "longitude": 106.836149,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道火炬社区蟠龙卫生室",
+    "address": "桐梓县娄山关街道蟠龙大道蟠龙首府5、A1栋1层1-6号",
+    "latitude": 28.121605,
+    "longitude": 106.815149,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县娄山关街道火炬社区南部新城B区卫生室",
+    "address": "桐梓县娄山关街道火炬社区南部新城B区燎原路27号",
+    "latitude": 28.118078,
+    "longitude": 106.826633,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇高岗社区令坝卫生室",
+    "address": "桐梓县九坝镇高岗社区令坝组",
+    "latitude": 28.202452,
+    "longitude": 106.790329,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇高岗社区中心卫生室",
+    "address": "桐梓县九坝镇高岗社区栗子九坝中心旁",
+    "latitude": 28.19843,
+    "longitude": 106.77119,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇高岗社区野猫孔卫生室",
+    "address": "桐梓县九坝镇高岗社区野猫孔",
+    "latitude": 28.206496,
+    "longitude": 106.756251,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇山堡社区核桃坪卫生室",
+    "address": "桐梓县九坝镇山堡社区核桃坪",
+    "latitude": 28.23995,
+    "longitude": 106.709819,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇山堡社区中心卫生室",
+    "address": "桐梓县九坝镇山堡社区云上九坝民宿旁",
+    "latitude": 28.168671,
+    "longitude": 106.77189,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇天池村转山卫生室",
+    "address": "桐梓县九坝镇天池村转山",
+    "latitude": 28.168671,
+    "longitude": 106.77189,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇天池花园卫生室",
+    "address": "桐梓县九坝镇天池花园云玺度假酒店旁",
+    "latitude": 28.184962,
+    "longitude": 106.790378,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇天池村上天池卫生室",
+    "address": "桐梓县九坝镇天池村上天池",
+    "latitude": 28.168671,
+    "longitude": 106.77189,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇天池村学堂卫生室",
+    "address": "桐梓县九坝镇天池村学堂",
+    "latitude": 28.168671,
+    "longitude": 106.77189,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇水河村中心卫生室",
+    "address": "桐梓县九坝镇水河村蒲家街上",
+    "latitude": 28.18171,
+    "longitude": 106.67835,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇水河村田沟卫生室",
+    "address": "桐梓县九坝镇水河村田沟组",
+    "latitude": 28.18171,
+    "longitude": 106.67835,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇水河村矿山卫生室",
+    "address": "桐梓县九坝镇水河村矿山组",
+    "latitude": 28.18171,
+    "longitude": 106.67835,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇槐子村槐子卫生室",
+    "address": "桐梓县九坝镇槐子村槐子烟站旁",
+    "latitude": 28.18471,
+    "longitude": 106.74647,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇槐子村梅子岗卫生室",
+    "address": "桐梓县九坝镇槐子村梅子岗",
+    "latitude": 28.187334,
+    "longitude": 106.720244,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇槐子村中心卫生室",
+    "address": "桐梓县九坝镇槐子村丁梨",
+    "latitude": 28.18846,
+    "longitude": 106.743481,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇白盐井村龙塘卫生室",
+    "address": "桐梓县九坝镇白盐井村龙塘",
+    "latitude": 28.220377,
+    "longitude": 106.732023,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇白盐井村白盐井卫生室",
+    "address": "桐梓县九坝镇白盐井村白盐井小学西侧",
+    "latitude": 28.221874,
+    "longitude": 106.731488,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇白盐井村赵安卫生室",
+    "address": "桐梓县九坝镇白盐井村赵安坝",
+    "latitude": 28.220377,
+    "longitude": 106.732023,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇联合村程家岗卫生室",
+    "address": "桐梓县九坝镇联合村村民委员会旁",
+    "latitude": 28.16335,
+    "longitude": 106.67447,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县九坝镇联合村杉坪卫生室",
+    "address": "桐梓县九坝镇联合村杉坪组",
+    "latitude": 28.16335,
+    "longitude": 106.67447,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县羊磴镇苦楝村卫生室",
+    "address": "桐梓县羊磴镇苦楝村老街",
+    "latitude": 28.715877,
+    "longitude": 106.970521,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县羊磴镇棉地村卫生室",
+    "address": "桐梓县羊磴镇棉地村大坪",
+    "latitude": 28.748608,
+    "longitude": 106.99854,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县羊磴镇羊岩村卫生室",
+    "address": "桐梓县羊磴镇羊岩村环石",
+    "latitude": 28.72126,
+    "longitude": 106.94264,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县羊磴镇白果村卫生室",
+    "address": "桐梓县羊磴镇白果村和平组",
+    "latitude": 28.678119,
+    "longitude": 106.99281,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县羊磴镇田坪村卫生室",
+    "address": "桐梓县羊磴镇田坪村街上",
+    "latitude": 28.689721,
+    "longitude": 107.028749,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县羊磴镇桐林村卫生室",
+    "address": "桐梓县羊磴镇桐林村河坝",
+    "latitude": 28.766,
+    "longitude": 107.00593,
+    "confidence": 80
+  },
+  {
+    "name": "桐梓县羊磴镇双龙村卫生室",
+    "address": "桐梓县羊磴镇双龙村兴龙",
+    "latitude": 28.80073,
+    "longitude": 107.00928,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县羊磴镇高山村卫生室",
+    "address": "桐梓县羊磴镇高山村新华组",
+    "latitude": 28.80398,
+    "longitude": 107.030739,
+    "confidence": 90
+  },
+  {
+    "name": " 桐梓县高桥镇火石村大土湾卫生室",
+    "address": "高桥镇火石村大土湾组5号",
+    "latitude": 28.068705,
+    "longitude": 106.65552,
+    "confidence": 75
+  },
+  {
+    "name": " 桐梓县高桥镇斋郎村银岗卫生室",
+    "address": "高桥镇斋郎村迎岗组14号",
+    "latitude": 28.064842,
+    "longitude": 106.66807,
+    "confidence": 75
+  },
+  {
+    "name": " 桐梓县高桥镇周市社区坪上卫生室",
+    "address": "高桥镇周市社区坪上组13号",
+    "latitude": 28.127988,
+    "longitude": 106.709434,
+    "confidence": 75
+  },
+  {
+    "name": " 桐梓县高桥镇两河社区中心卫生室",
+    "address": "高桥镇两河社区官坝组",
+    "latitude": 28.10087,
+    "longitude": 106.68514,
+    "confidence": 75
+  },
+  {
+    "name": " 桐梓县高桥镇高桥社区中心卫生室",
+    "address": "高桥镇高桥街上忠慧路86号",
+    "latitude": 28.08547,
+    "longitude": 106.67689,
+    "confidence": 75
+  },
+  {
+    "name": " 桐梓县高桥镇两河社区桃子坪卫生室",
+    "address": "高桥镇两河社区桃坪组10号\n",
+    "latitude": 28.10087,
+    "longitude": 106.68514,
+    "confidence": 75
+  },
+  {
+    "name": " 桐梓县高桥镇斋郎村麻子坝卫生室",
+    "address": "高桥镇斋郎村麻子坝组10号",
+    "latitude": 28.064842,
+    "longitude": 106.66807,
+    "confidence": 75
+  },
+  {
+    "name": " 桐梓县高桥镇青岗村中心卫生室",
+    "address": "高桥镇青杠村岩底下组",
+    "latitude": 28.10868,
+    "longitude": 106.67898,
+    "confidence": 75
+  },
+  {
+    "name": " 桐梓县高桥镇火石村火石岭卫生室",
+    "address": "高桥镇火石村龙洞湾组",
+    "latitude": 28.07393,
+    "longitude": 106.64908,
+    "confidence": 75
+  },
+  {
+    "name": " 桐梓县高桥镇龙爪村中心卫生室",
+    "address": "高桥镇龙爪村杨家寨组",
+    "latitude": 28.063741,
+    "longitude": 106.66519,
+    "confidence": 75
+  },
+  {
+    "name": " 桐梓县高桥镇兴隆村石坂滩卫生室",
+    "address": "高桥镇兴隆村石板滩",
+    "latitude": 28.1476,
+    "longitude": 106.7298,
+    "confidence": 65
+  },
+  {
+    "name": " 桐梓县高桥镇兴隆村上溪卫生室",
+    "address": "高桥镇兴隆村上溪沟组112号",
+    "latitude": 28.150322,
+    "longitude": 106.72714,
+    "confidence": 75
+  },
+  {
+    "name": " 桐梓县高桥镇鸭塘村电湾卫生室",
+    "address": "桐梓县高桥镇鸭塘村电湾",
+    "latitude": 28.078099,
+    "longitude": 106.68984,
+    "confidence": 90
+  },
+  {
+    "name": " 桐梓县高桥镇周市社区中心卫生室",
+    "address": "桐梓县高桥镇周市社区街上",
+    "latitude": 28.127988,
+    "longitude": 106.709434,
+    "confidence": 90
+  },
+  {
+    "name": " 桐梓县高桥镇鸭塘村卫生室",
+    "address": "桐梓县高桥镇鸭塘村雷打石组\n",
+    "latitude": 28.078099,
+    "longitude": 106.68984,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县马鬃乡中岗村卫生室",
+    "address": "桐梓县马鬃乡中岗村麻土组",
+    "latitude": 28.210441,
+    "longitude": 106.97175,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县马鬃乡龙台村卫生室",
+    "address": "桐梓县马鬃乡龙台村龙台组",
+    "latitude": 28.23154,
+    "longitude": 106.97451,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县马鬃桃子村卫生室",
+    "address": "桐梓县马鬃乡桃子村桃子台组",
+    "latitude": 28.27577,
+    "longitude": 106.95534,
+    "confidence": 80
+  },
+  {
+    "name": "桐梓县马鬃乡小坝村卫生室",
+    "address": "桐梓县马鬃乡小坝组还头弯组",
+    "latitude": 28.16149,
+    "longitude": 106.821621,
+    "confidence": 90
+  },
+  {
+    "name": "桐梓县马鬃乡出水村卫生室",
+    "address": "桐梓县马鬃乡出水村新场组",
+    "latitude": 28.2254,
+    "longitude": 106.93033,
+    "confidence": 80
+  },
+  {
+    "name": "桐梓县马鬃乡石板村卫生室",
+    "address": "桐梓县马鬃乡石板村干沟组",
+    "latitude": 28.21878,
+    "longitude": 106.93122,
+    "confidence": 90
+  },
+  {
+    "name": "",
+    "address": "",
+    "latitude": null,
+    "longitude": null,
+    "confidence": 10
+  },
+  {
+    "name": "",
+    "address": "",
+    "latitude": null,
+    "longitude": null,
+    "confidence": 10
+  },
+  {
+    "name": "",
+    "address": "",
+    "latitude": null,
+    "longitude": null,
+    "confidence": 10
+  },
+  {
+    "name": "",
+    "address": "",
+    "latitude": null,
+    "longitude": null,
+    "confidence": 10
+  },
+  {
+    "name": "",
+    "address": "",
+    "latitude": null,
+    "longitude": null,
+    "confidence": 10
+  }
+]
